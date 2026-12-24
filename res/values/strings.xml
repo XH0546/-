@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动答题助手</string>
+    <string name="acc_desc">用于读取当前题目文本并自动点击正确选项。不会读取或上传与答题无关的内容。</string>
+</resources>
